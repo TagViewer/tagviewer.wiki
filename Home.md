@@ -1,1 +1,1 @@
-Welcome to the tagviewer wiki!
+Our documentation is hosted by GitBook (which is greatly appreciated!). Please refer to [https://tagviewer.gitbook.io/tagviewer](https://tagviewer.gitbook.io/tagviewer) to read our docs.
